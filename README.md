@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # NOIRÉ SCENT website
 
 A responsive storefront prototype built with plain HTML, CSS and JavaScript.
@@ -11,6 +10,9 @@ A responsive storefront prototype built with plain HTML, CSS and JavaScript.
 
 ## Run locally
 Open `index.html` in a browser, or serve this folder with a local development server. All pages share the `assets/` folder.
+
+## Deploy on Vercel
+Import this repository and use the repository root as the project root. `vercel.json` configures Vercel to serve the static files from that root without running a framework build. Redeploy after changing the deployment configuration.
 
 ## Interactions
 - Responsive navigation
@@ -28,6 +30,3 @@ Open `index.html` in a browser, or serve this folder with a local development se
 - Test accessibility, browser compatibility and production hosting
 
 Product photographs in `assets/` are crops from the original brand artwork supplied in the conversation.
-=======
-# Noire-Scent
->>>>>>> 6cb6b997f61d435ac5641a3fcb5338fde53bb0b5
