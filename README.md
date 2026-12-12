@@ -14,6 +14,9 @@ Open `index.html` in a browser, or serve this folder with a local development se
 ## Deploy on Vercel
 Import this repository and use the repository root as the project root. `vercel.json` configures Vercel to serve the static files from that root without running a framework build. Redeploy after changing the deployment configuration.
 
+## GitHub Pages backup
+The `Deploy GitHub Pages` workflow publishes the static site from the `main` branch. Once the first deployment completes, the backup site is available at `https://bd7recovari-boop.github.io/Noire-Scent/`.
+
 ## Interactions
 - Responsive navigation
 - Collection filters and links to product pages
